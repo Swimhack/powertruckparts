@@ -130,3 +130,53 @@ body { font-family: 'Barlow', sans-serif; background: var(--dark); color: var(--
 @media (max-width: 480px) {
     .why-grid { grid-template-columns: 1fr; }
 }
+
+/* ===== SPANISH / BILINGUAL ADDITIONS ===== */
+
+.spanish-topbar { color: var(--orange); font-weight: 600; }
+.topbar-hide-sm { }
+
+.nav-right { display: flex; align-items: center; gap: 1rem; }
+.spanish-nav-badge { background: rgba(249,115,22,0.15); border: 1px solid rgba(249,115,22,0.35); color: var(--orange); font-size: 0.8rem; font-weight: 700; padding: 0.3rem 0.75rem; border-radius: 50px; letter-spacing: 0.3px; white-space: nowrap; }
+
+/* HERO WITH PHOTO */
+.hero-photo { background-image: url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1600&q=80'); background-size: cover; background-position: center 40%; }
+.hero-photo .hero-overlay { background: rgba(0,0,0,0.72); }
+.hero-badges { display: flex; gap: 0.75rem; flex-wrap: wrap; margin-bottom: 1.5rem; }
+.hero-badge-spanish { display: inline-block; background: rgba(249,115,22,0.2); border: 1px solid rgba(249,115,22,0.5); color: var(--orange); padding: 0.4rem 1rem; border-radius: 50px; font-size: 0.85rem; font-weight: 700; letter-spacing: 0.5px; }
+.hero-sub-es { font-family: 'Barlow Condensed', sans-serif; font-size: 1.5rem; font-weight: 600; color: rgba(255,255,255,0.9); margin-bottom: 0.5rem; letter-spacing: 0.5px; }
+.hero-sub { font-size: 1rem; color: var(--gray); line-height: 1.6; margin-bottom: 2rem; max-width: 560px; }
+
+/* PHOTO STRIP */
+.photo-strip { overflow: hidden; }
+.photo-strip-grid { display: grid; grid-template-columns: repeat(4, 1fr); height: 240px; }
+.photo-strip-item { background-size: cover; background-position: center; position: relative; overflow: hidden; }
+.photo-strip-item::after { content: ''; position: absolute; inset: 0; background: rgba(0,0,0,0.35); transition: background 0.3s; }
+.photo-strip-item:hover::after { background: rgba(0,0,0,0.15); }
+.photo-strip-label { position: absolute; bottom: 0; left: 0; right: 0; z-index: 2; padding: 0.6rem 1rem; background: linear-gradient(transparent, rgba(0,0,0,0.8)); font-family: 'Barlow Condensed', sans-serif; font-size: 1rem; font-weight: 700; color: var(--white); letter-spacing: 0.5px; }
+
+/* PARTS CARD WITH PHOTO */
+.part-card-photo { padding: 0; overflow: hidden; position: relative; min-height: 220px; display: flex; flex-direction: column; justify-content: flex-end; }
+.part-card-img-bg { position: absolute; inset: 0; background-image: var(--card-img); background-size: cover; background-position: center; opacity: 0.18; transition: opacity 0.3s; }
+.part-card-photo:hover .part-card-img-bg { opacity: 0.3; }
+.part-card-body { position: relative; z-index: 1; padding: 1.5rem 1.75rem 1.75rem; background: linear-gradient(transparent, rgba(0,0,0,0.6)); }
+.part-card-photo .part-icon { font-size: 2rem; margin-bottom: 0.5rem; }
+.part-card-photo h3 { font-family: 'Barlow Condensed', sans-serif; font-size: 1.35rem; font-weight: 700; margin-bottom: 0.4rem; }
+.part-card-photo p { font-size: 0.875rem; color: var(--gray); line-height: 1.5; }
+
+/* REVIEWS 2-COL ON WIDE */
+.reviews-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.5rem; }
+
+/* FOOTER SPANISH */
+.footer-spanish { color: var(--orange); font-weight: 600; font-size: 0.9rem; margin-top: 0.4rem; }
+
+/* RESPONSIVE ADDITIONS */
+@media (max-width: 900px) {
+    .photo-strip-grid { grid-template-columns: repeat(2, 1fr); height: 320px; }
+    .spanish-nav-badge { display: none; }
+}
+@media (max-width: 600px) {
+    .photo-strip-grid { grid-template-columns: repeat(2, 1fr); height: 260px; }
+    .topbar-hide-sm { display: none; }
+    .hero-sub { display: none; }
+}

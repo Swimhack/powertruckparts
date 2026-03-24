@@ -3,20 +3,25 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About Us — Power Truck Parts LLC | Katy, TX</title>
-    <meta name="description" content="Power Truck Parts LLC — your local heavy duty truck parts supplier in Katy, Texas. Serving Harris County fleets and owner-operators.">
+    <title>Nosotros / About — Power Truck Parts LLC | Katy, TX</title>
+    <meta name="description" content="Power Truck Parts LLC — tu proveedor local de piezas para camiones en Katy, Texas. Se Habla Español. Serving Harris County.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="/css/style.css">
     <style>
-        .page-hero { background: var(--black); padding: 60px 0; border-bottom: 3px solid var(--orange); }
+        .page-hero { background: var(--black); padding: 60px 0; border-bottom: 3px solid var(--orange); background-image:url('https://images.unsplash.com/photo-1519003722824-194d4455a60c?auto=format&fit=crop&w=1400&q=75'); background-size:cover; background-position:center; position:relative; }
+        .page-hero::before { content:''; position:absolute; inset:0; background:rgba(0,0,0,0.8); }
+        .page-hero .container { position:relative; z-index:1; }
         .page-hero h1 { font-family: 'Barlow Condensed', sans-serif; font-size: 3rem; font-weight: 800; margin-bottom: 0.5rem; }
         .page-hero p { color: var(--gray); font-size: 1.1rem; }
+        .page-hero .spanish-badge-inline { display:inline-block; background:rgba(249,115,22,0.2); border:1px solid var(--orange); color:var(--orange); padding:0.35rem 0.9rem; border-radius:50px; font-size:0.85rem; font-weight:700; margin-top:0.75rem; }
         .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: start; }
         .about-text h2 { font-family: 'Barlow Condensed', sans-serif; font-size: 2.2rem; font-weight: 800; margin-bottom: 1rem; }
         .about-text p { color: var(--gray); line-height: 1.8; margin-bottom: 1rem; }
-        .stats-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin: 3rem 0; }
+        .about-photo { border-radius: 12px; overflow: hidden; margin-bottom: 1.5rem; }
+        .about-photo img { width: 100%; height: 260px; object-fit: cover; display: block; }
+        .stats-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin: 0 0 1.5rem; }
         .stat-box { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 1.75rem; text-align: center; }
         .stat-num { font-family: 'Barlow Condensed', sans-serif; font-size: 3rem; font-weight: 800; color: var(--orange); display: block; }
         .stat-label { color: var(--gray); font-size: 0.9rem; }
@@ -26,17 +31,24 @@
         .hours-row:last-child { border-bottom: none; }
         .hours-row .day { font-weight: 600; color: var(--white); }
         .open { color: var(--orange) !important; }
-        @media(max-width:768px){ .about-grid{grid-template-columns:1fr;} .stats-row{grid-template-columns:1fr 1fr;} }
+        .values-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-top: 3rem; }
+        .value-card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 1.75rem; text-align: center; }
+        .value-icon { font-size: 2.5rem; margin-bottom: 1rem; }
+        .value-card h3 { font-family: 'Barlow Condensed', sans-serif; font-size: 1.3rem; font-weight: 700; margin-bottom: 0.5rem; color: var(--orange); }
+        .value-card p { color: var(--gray); font-size: 0.9rem; line-height: 1.6; }
+        @media(max-width:900px){ .about-grid{grid-template-columns:1fr;} .stats-row{grid-template-columns:1fr 1fr;} .values-grid{grid-template-columns:1fr 1fr;} }
+        @media(max-width:600px){ .values-grid{grid-template-columns:1fr;} .stats-row{grid-template-columns:1fr 1fr;} }
     </style>
 </head>
 <body>
-<div class="topbar"><div class="container"><span>📍 3313 Porter Rd D Suite 103, Katy, TX 77493</span><span class="sep">|</span><span>Mon–Sat: Open until 6 PM</span><a href="tel:3469076717" class="topbar-phone">📞 (346) 907-6717</a></div></div>
-<nav class="navbar"><div class="container nav-inner"><a href="/" class="logo"><span class="logo-power">POWER</span><span class="logo-truck">TRUCK PARTS</span><span class="logo-llc">LLC</span></a><button class="nav-toggle" onclick="toggleNav()">☰</button><ul class="nav-links" id="navLinks"><li><a href="/">Home</a></li><li><a href="/parts.html">Parts</a></li><li><a href="/about.html">About</a></li><li><a href="/contact.html">Contact</a></li></ul></div></nav>
+<div class="topbar"><div class="container"><span>📍 3313 Porter Rd D Suite 103, Katy, TX 77493</span><span class="sep">|</span><span>Lun–Sáb: Hasta las 6 PM</span><span class="sep topbar-hide-sm">|</span><span class="spanish-topbar topbar-hide-sm">🇲🇽 Se Habla Español</span><a href="tel:3469076717" class="topbar-phone">📞 (346) 907-6717</a></div></div>
+<nav class="navbar"><div class="container nav-inner"><a href="/" class="logo"><span class="logo-power">POWER</span><span class="logo-truck">TRUCK PARTS</span><span class="logo-llc">LLC</span></a><div class="nav-right"><span class="spanish-nav-badge">🇲🇽 Se Habla Español</span><button class="nav-toggle" onclick="toggleNav()">☰</button></div><ul class="nav-links" id="navLinks"><li><a href="/">Home</a></li><li><a href="/parts.html">Parts / Piezas</a></li><li><a href="/about.html">About / Nosotros</a></li><li><a href="/contact.html">Contact / Contacto</a></li></ul></div></nav>
 
 <section class="page-hero">
     <div class="container">
-        <h1>About <span class="accent">Power Truck Parts</span></h1>
-        <p>Locally owned and operated in Katy, Texas — serving Harris County since day one.</p>
+        <h1>Nosotros / <span class="accent">About Us</span></h1>
+        <p>Localmente propio y operado en Katy, Texas — sirviendo a Harris County con orgullo.</p>
+        <div class="spanish-badge-inline">🇲🇽 Se Habla Español</div>
     </div>
 </section>
 
@@ -44,28 +56,49 @@
     <div class="container">
         <div class="about-grid">
             <div class="about-text">
-                <h2>Your Local Heavy Duty Parts Supplier</h2>
-                <p>Power Truck Parts LLC was built to serve the working trucks that keep Texas moving. We're a locally owned parts supplier based in Katy — conveniently located in Harris County to serve commercial fleets, independent truckers, and repair shops across the Greater Houston area.</p>
-                <p>We carry an extensive inventory of new, OEM, and quality aftermarket parts for all major heavy duty truck brands. When your truck is down, downtime costs money — that's why we focus on fast availability and real expertise to get you back on the road.</p>
-                <p>Whether you're running a single owner-operator rig or managing a full fleet, we offer the parts, pricing, and service you need. Fleet accounts welcome with volume pricing available.</p>
-                <a href="/contact.html" class="btn btn-primary" style="margin-top:1rem;display:inline-block;">Set Up a Fleet Account</a>
+                <h2>Tu Proveedor Local de Confianza</h2>
+                <p>Power Truck Parts LLC nació para servir a los camioneros que mantienen a Texas en movimiento. Somos un proveedor de piezas de propiedad local, ubicado en Katy — estratégicamente situado en el condado de Harris para atender flotas comerciales, transportistas independientes y talleres de reparación en toda el área metropolitana de Houston.</p>
+                <p>We carry an extensive inventory of new, OEM, and quality aftermarket parts for all major heavy duty truck brands. When your truck is down, every hour costs money — that's why we focus on fast availability and real expertise to get you back on the road.</p>
+                <p>Hablamos español. Entendemos tu negocio. Whether you're running a single owner-operator rig or managing a full fleet, we offer the parts, pricing, and personal service you need. Fleet accounts welcome with volume pricing available.</p>
+                <a href="/contact.html" class="btn btn-primary" style="margin-top:1rem;display:inline-block;">Configurar Cuenta / Set Up Fleet Account</a>
             </div>
             <div>
-                <div class="stats-row" style="margin:0 0 1.5rem;">
+                <div class="about-photo">
+                    <img src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=700&q=80" alt="Heavy duty trucks — Power Truck Parts LLC" loading="lazy">
+                </div>
+                <div class="stats-row">
                     <div class="stat-box"><span class="stat-num">4.4⭐</span><span class="stat-label">Google Rating</span></div>
-                    <div class="stat-box"><span class="stat-num">26+</span><span class="stat-label">Reviews</span></div>
-                    <div class="stat-box"><span class="stat-num">100s</span><span class="stat-label">Parts In Stock</span></div>
+                    <div class="stat-box"><span class="stat-num">26+</span><span class="stat-label">Reseñas</span></div>
+                    <div class="stat-box"><span class="stat-num">100s</span><span class="stat-label">Piezas en Stock</span></div>
                 </div>
                 <div class="hours-card">
-                    <h3>📅 Hours of Operation</h3>
-                    <div class="hours-row"><span class="day">Monday</span><span class="open">Open · Until 6:00 PM</span></div>
-                    <div class="hours-row"><span class="day">Tuesday</span><span class="open">Open · Until 6:00 PM</span></div>
-                    <div class="hours-row"><span class="day">Wednesday</span><span class="open">Open · Until 6:00 PM</span></div>
-                    <div class="hours-row"><span class="day">Thursday</span><span class="open">Open · Until 6:00 PM</span></div>
-                    <div class="hours-row"><span class="day">Friday</span><span class="open">Open · Until 6:00 PM</span></div>
-                    <div class="hours-row"><span class="day">Saturday</span><span class="open">Open · Until 6:00 PM</span></div>
-                    <div class="hours-row"><span class="day">Sunday</span><span style="color:var(--gray)">Closed</span></div>
+                    <h3>📅 Horario de Atención</h3>
+                    <div class="hours-row"><span class="day">Lunes / Monday</span><span class="open">Abierto · Until 6:00 PM</span></div>
+                    <div class="hours-row"><span class="day">Martes / Tuesday</span><span class="open">Abierto · Until 6:00 PM</span></div>
+                    <div class="hours-row"><span class="day">Miércoles / Wednesday</span><span class="open">Abierto · Until 6:00 PM</span></div>
+                    <div class="hours-row"><span class="day">Jueves / Thursday</span><span class="open">Abierto · Until 6:00 PM</span></div>
+                    <div class="hours-row"><span class="day">Viernes / Friday</span><span class="open">Abierto · Until 6:00 PM</span></div>
+                    <div class="hours-row"><span class="day">Sábado / Saturday</span><span class="open">Abierto · Until 6:00 PM</span></div>
+                    <div class="hours-row"><span class="day">Domingo / Sunday</span><span style="color:var(--gray)">Cerrado / Closed</span></div>
                 </div>
+            </div>
+        </div>
+
+        <div class="values-grid">
+            <div class="value-card">
+                <div class="value-icon">🇲🇽</div>
+                <h3>Se Habla Español</h3>
+                <p>Atención completa en español. Entendemos tu idioma y tus necesidades.</p>
+            </div>
+            <div class="value-card">
+                <div class="value-icon">🔩</div>
+                <h3>Calidad Garantizada</h3>
+                <p>Piezas nuevas, OEM y aftermarket de calidad para todas las marcas principales.</p>
+            </div>
+            <div class="value-card">
+                <div class="value-icon">🤝</div>
+                <h3>Confianza y Servicio</h3>
+                <p>Trato justo, precios honestos y el compromiso de mantenerte en la carretera.</p>
             </div>
         </div>
     </div>
@@ -73,16 +106,16 @@
 
 <section class="cta-banner">
     <div class="container">
-        <h2>Ready to Get the Part You Need?</h2>
-        <p>Call us or stop by — we'll take care of you.</p>
+        <h2>¿Listo para Trabajar Juntos?</h2>
+        <p>Llámanos hoy — te atendemos en español e inglés.</p>
         <div class="cta-actions">
             <a href="tel:3469076717" class="btn btn-primary">📞 (346) 907-6717</a>
-            <a href="/contact.html" class="btn btn-outline-white">Send a Message</a>
+            <a href="/contact.html" class="btn btn-outline-white">Envíanos un Mensaje</a>
         </div>
     </div>
 </section>
 
-<footer class="footer"><div class="container footer-inner"><div class="footer-brand"><span class="logo-power">POWER</span> <span class="logo-truck">TRUCK PARTS</span> <span class="logo-llc">LLC</span><p>Your heavy duty truck parts supplier in Katy, Texas.</p></div><div class="footer-links"><a href="/">Home</a><a href="/parts.html">Parts</a><a href="/about.html">About</a><a href="/contact.html">Contact</a></div><div class="footer-contact"><div>📍 3313 Porter Rd D Suite 103, Katy TX 77493</div><div>📞 <a href="tel:3469076717">(346) 907-6717</a></div></div></div><div class="footer-bottom"><div class="container">© 2026 Power Truck Parts LLC · Katy, TX</div></div></footer>
+<footer class="footer"><div class="container footer-inner"><div class="footer-brand"><span class="logo-power">POWER</span> <span class="logo-truck">TRUCK PARTS</span> <span class="logo-llc">LLC</span><p>Tu proveedor de piezas para camiones pesados en Katy, Texas.</p><p class="footer-spanish">🇲🇽 Se Habla Español · We Speak Spanish</p></div><div class="footer-links"><a href="/">Home</a><a href="/parts.html">Parts / Piezas</a><a href="/about.html">About / Nosotros</a><a href="/contact.html">Contact / Contacto</a></div><div class="footer-contact"><div>📍 3313 Porter Rd D Suite 103, Katy TX 77493</div><div>📞 <a href="tel:3469076717">(346) 907-6717</a></div><div style="margin-top:0.5rem;color:var(--orange);font-weight:600;">🇲🇽 Hablamos Español</div></div></div><div class="footer-bottom"><div class="container">© 2026 Power Truck Parts LLC · Katy, TX · Se Habla Español</div></div></footer>
 <script>function toggleNav(){document.getElementById('navLinks').classList.toggle('open');}</script>
 </body>
 </html>

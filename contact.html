@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact — Power Truck Parts LLC | Katy, TX</title>
-    <meta name="description" content="Contact Power Truck Parts LLC in Katy, TX. Call (346) 907-6717 or send a message to request a part or get a quote.">
+    <title>Contacto / Contact — Power Truck Parts LLC | Katy, TX</title>
+    <meta name="description" content="Contáctanos en Power Truck Parts LLC, Katy TX. Se Habla Español. Call (346) 907-6717 — pide una pieza o solicita un presupuesto.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
@@ -20,8 +20,12 @@
         .info-label { font-weight: 600; color: var(--white); margin-bottom: 0.25rem; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.5px; }
         .info-val { color: var(--gray); font-size: 0.95rem; }
         .info-val a { color: var(--orange); text-decoration: none; }
+        .spanish-info-card { background: rgba(249,115,22,0.1); border: 1px solid rgba(249,115,22,0.4); border-radius: 10px; padding: 1.25rem 1.5rem; margin-bottom: 1rem; display: flex; align-items: center; gap: 1rem; }
+        .spanish-info-card strong { color: var(--orange); font-size: 1rem; font-weight: 700; display: block; }
+        .spanish-info-card span { color: var(--gray); font-size: 0.9rem; }
         .contact-form { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 2rem; }
-        .contact-form h2 { font-family: 'Barlow Condensed', sans-serif; font-size: 1.8rem; font-weight: 800; margin-bottom: 1.5rem; }
+        .contact-form h2 { font-family: 'Barlow Condensed', sans-serif; font-size: 1.8rem; font-weight: 800; margin-bottom: 0.25rem; }
+        .contact-form .form-subtitle { color: var(--gray); font-size: 0.9rem; margin-bottom: 1.5rem; }
         .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
         .form-group { margin-bottom: 1.25rem; }
         .form-group label { display: block; font-size: 0.9rem; font-weight: 600; margin-bottom: 0.4rem; color: var(--gray); }
@@ -36,13 +40,13 @@
     </style>
 </head>
 <body>
-<div class="topbar"><div class="container"><span>📍 3313 Porter Rd D Suite 103, Katy, TX 77493</span><span class="sep">|</span><span>Mon–Sat: Open until 6 PM</span><a href="tel:3469076717" class="topbar-phone">📞 (346) 907-6717</a></div></div>
-<nav class="navbar"><div class="container nav-inner"><a href="/" class="logo"><span class="logo-power">POWER</span><span class="logo-truck">TRUCK PARTS</span><span class="logo-llc">LLC</span></a><button class="nav-toggle" onclick="toggleNav()">☰</button><ul class="nav-links" id="navLinks"><li><a href="/">Home</a></li><li><a href="/parts.html">Parts</a></li><li><a href="/about.html">About</a></li><li><a href="/contact.html">Contact</a></li></ul></div></nav>
+<div class="topbar"><div class="container"><span>📍 3313 Porter Rd D Suite 103, Katy, TX 77493</span><span class="sep">|</span><span>Lun–Sáb: Hasta las 6 PM</span><span class="sep topbar-hide-sm">|</span><span class="spanish-topbar topbar-hide-sm">🇲🇽 Se Habla Español</span><a href="tel:3469076717" class="topbar-phone">📞 (346) 907-6717</a></div></div>
+<nav class="navbar"><div class="container nav-inner"><a href="/" class="logo"><span class="logo-power">POWER</span><span class="logo-truck">TRUCK PARTS</span><span class="logo-llc">LLC</span></a><div class="nav-right"><span class="spanish-nav-badge">🇲🇽 Se Habla Español</span><button class="nav-toggle" onclick="toggleNav()">☰</button></div><ul class="nav-links" id="navLinks"><li><a href="/">Home</a></li><li><a href="/parts.html">Parts / Piezas</a></li><li><a href="/about.html">About / Nosotros</a></li><li><a href="/contact.html">Contact / Contacto</a></li></ul></div></nav>
 
 <section class="page-hero">
     <div class="container">
-        <h1>Contact <span class="accent">Us</span></h1>
-        <p>Call us, stop by, or send a message. We'll get back to you fast.</p>
+        <h1>Contacto <span class="accent">/ Contact</span></h1>
+        <p>Llámanos, visítanos o mándanos un mensaje — te respondemos rápido.</p>
     </div>
 </section>
 
@@ -50,60 +54,65 @@
     <div class="container">
         <div class="contact-grid">
             <div class="contact-info">
-                <h2>Get In Touch</h2>
+                <h2>Estamos Aquí para Ti</h2>
+                <div class="spanish-info-card">
+                    <div style="font-size:2rem;">🇲🇽</div>
+                    <div><strong>Se Habla Español</strong><span>Atención completa en tu idioma — llámanos sin problema.</span></div>
+                </div>
                 <div class="info-card">
                     <div class="info-icon">📞</div>
-                    <div><div class="info-label">Phone</div><div class="info-val"><a href="tel:3469076717">(346) 907-6717</a></div></div>
+                    <div><div class="info-label">Teléfono / Phone</div><div class="info-val"><a href="tel:3469076717">(346) 907-6717</a></div></div>
                 </div>
                 <div class="info-card">
                     <div class="info-icon">📍</div>
-                    <div><div class="info-label">Address</div><div class="info-val">3313 Porter Rd D Suite 103<br>Katy, TX 77493</div></div>
+                    <div><div class="info-label">Dirección / Address</div><div class="info-val">3313 Porter Rd D Suite 103<br>Katy, TX 77493</div></div>
                 </div>
                 <div class="info-card">
                     <div class="info-icon">🕐</div>
-                    <div><div class="info-label">Hours</div><div class="info-val">Mon–Sat: Open until 6:00 PM<br>Sunday: Closed</div></div>
+                    <div><div class="info-label">Horario / Hours</div><div class="info-val">Lun–Sáb / Mon–Sat: Hasta las 6:00 PM<br>Domingo / Sunday: Cerrado</div></div>
                 </div>
                 <div style="margin-top:1.5rem;">
                     <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3462.5!2d-95.72!3d29.785!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8640e2b46bc1f79b%3A0x3f26cd8ce18e0bc2!2s3313%20Porter%20Rd%20D%2C%20Katy%2C%20TX%2077493!5e0!3m2!1sen!2sus!4v1" width="100%" height="250" style="border:0;border-radius:10px;" allowfullscreen="" loading="lazy"></iframe>
                 </div>
             </div>
             <div class="contact-form">
-                <h2>Request a Part or Quote</h2>
+                <h2>Pedir Pieza / Get a Quote</h2>
+                <p class="form-subtitle">Llena el formulario o llámanos directamente — te atendemos en español e inglés.</p>
                 <form id="contactForm" onsubmit="handleSubmit(event)">
                     <div class="form-row">
-                        <div class="form-group"><label>Your Name *</label><input type="text" name="name" required placeholder="John Smith"></div>
-                        <div class="form-group"><label>Phone Number *</label><input type="tel" name="phone" required placeholder="(713) 555-0000"></div>
+                        <div class="form-group"><label>Nombre / Name *</label><input type="text" name="name" required placeholder="Juan García"></div>
+                        <div class="form-group"><label>Teléfono / Phone *</label><input type="tel" name="phone" required placeholder="(713) 555-0000"></div>
                     </div>
-                    <div class="form-group"><label>Email</label><input type="email" name="email" placeholder="you@example.com"></div>
+                    <div class="form-group"><label>Correo / Email</label><input type="email" name="email" placeholder="correo@ejemplo.com"></div>
                     <div class="form-group">
-                        <label>Inquiry Type</label>
+                        <label>Tipo de Consulta / Inquiry Type</label>
                         <select name="type">
-                            <option value="part-request">Part Request</option>
-                            <option value="quote">Get a Quote</option>
-                            <option value="fleet-account">Fleet Account</option>
-                            <option value="general">General Question</option>
+                            <option value="part-request">Pedir Pieza / Part Request</option>
+                            <option value="quote">Presupuesto / Get a Quote</option>
+                            <option value="fleet-account">Cuenta de Flota / Fleet Account</option>
+                            <option value="general">Pregunta General / General Question</option>
                         </select>
                     </div>
-                    <div class="form-group"><label>Truck Make & Model</label><input type="text" name="truck" placeholder="e.g. 2018 Peterbilt 579"></div>
-                    <div class="form-group"><label>Part Needed / Message *</label><textarea name="message" required placeholder="Describe the part you need or your question..."></textarea></div>
-                    <button type="submit" class="submit-btn">Send Message →</button>
-                    <div class="success-msg" id="successMsg">✅ Message sent! We'll get back to you shortly.</div>
+                    <div class="form-group"><label>Marca y Modelo del Camión / Truck Make &amp; Model</label><input type="text" name="truck" placeholder="Ej: 2018 Peterbilt 579"></div>
+                    <div class="form-group"><label>Pieza Necesaria / Part Needed *</label><textarea name="message" required placeholder="Describe la pieza que necesitas o tu pregunta... / Describe the part you need or your question..."></textarea></div>
+                    <button type="submit" class="submit-btn">Enviar Mensaje / Send Message →</button>
+                    <div class="success-msg" id="successMsg">✅ ¡Mensaje enviado! Te contactaremos pronto. / Message sent! We'll get back to you shortly.</div>
                 </form>
             </div>
         </div>
     </div>
 </section>
 
-<footer class="footer"><div class="container footer-inner"><div class="footer-brand"><span class="logo-power">POWER</span> <span class="logo-truck">TRUCK PARTS</span> <span class="logo-llc">LLC</span><p>Your heavy duty truck parts supplier in Katy, Texas.</p></div><div class="footer-links"><a href="/">Home</a><a href="/parts.html">Parts</a><a href="/about.html">About</a><a href="/contact.html">Contact</a></div><div class="footer-contact"><div>📍 3313 Porter Rd D Suite 103, Katy TX 77493</div><div>📞 <a href="tel:3469076717">(346) 907-6717</a></div></div></div><div class="footer-bottom"><div class="container">© 2026 Power Truck Parts LLC · Katy, TX</div></div></footer>
+<footer class="footer"><div class="container footer-inner"><div class="footer-brand"><span class="logo-power">POWER</span> <span class="logo-truck">TRUCK PARTS</span> <span class="logo-llc">LLC</span><p>Tu proveedor de piezas para camiones pesados en Katy, Texas.</p><p class="footer-spanish">🇲🇽 Se Habla Español · We Speak Spanish</p></div><div class="footer-links"><a href="/">Home</a><a href="/parts.html">Parts / Piezas</a><a href="/about.html">About / Nosotros</a><a href="/contact.html">Contact / Contacto</a></div><div class="footer-contact"><div>📍 3313 Porter Rd D Suite 103, Katy TX 77493</div><div>📞 <a href="tel:3469076717">(346) 907-6717</a></div><div style="margin-top:0.5rem;color:var(--orange);font-weight:600;">🇲🇽 Hablamos Español</div></div></div><div class="footer-bottom"><div class="container">© 2026 Power Truck Parts LLC · Katy, TX · Se Habla Español</div></div></footer>
 <script>
 function toggleNav(){document.getElementById('navLinks').classList.toggle('open');}
 async function handleSubmit(e) {
     e.preventDefault();
     const btn = document.querySelector('.submit-btn');
-    btn.textContent = 'Sending...'; btn.disabled = true;
+    btn.textContent = 'Enviando...'; btn.disabled = true;
     await new Promise(r => setTimeout(r, 800));
     document.getElementById('successMsg').style.display = 'block';
-    btn.textContent = 'Sent!';
+    btn.textContent = '¡Enviado!';
     e.target.reset();
 }
 </script>
