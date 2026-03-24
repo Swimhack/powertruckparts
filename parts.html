@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Truck Parts Inventory — Power Truck Parts LLC | Katy, TX</title>
+    <meta name="description" content="Heavy duty truck parts in Katy, TX. Engine, drivetrain, brakes, electrical and more for all major truck brands.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css">
+    <style>
+        .page-hero { background: var(--black); padding: 60px 0; border-bottom: 3px solid var(--orange); }
+        .page-hero h1 { font-family: 'Barlow Condensed', sans-serif; font-size: 3rem; font-weight: 800; margin-bottom: 0.5rem; }
+        .page-hero p { color: var(--gray); font-size: 1.1rem; }
+        .brands-strip { background: var(--black); padding: 2rem 0; border-bottom: 1px solid var(--border); }
+        .brands-label { color: var(--gray); font-size: 0.85rem; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 0.75rem; }
+        .brands-list { display: flex; gap: 2rem; flex-wrap: wrap; }
+        .brand-tag { background: var(--card); border: 1px solid var(--border); color: var(--white); padding: 0.4rem 1rem; border-radius: 4px; font-weight: 600; font-size: 0.9rem; }
+        .parts-category { margin-bottom: 3rem; }
+        .cat-header { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem; padding-bottom: 0.75rem; border-bottom: 2px solid var(--orange); }
+        .cat-icon { font-size: 2rem; }
+        .cat-header h2 { font-family: 'Barlow Condensed', sans-serif; font-size: 1.8rem; font-weight: 800; }
+        .parts-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 0.75rem; }
+        .part-item { background: var(--card); border: 1px solid var(--border); border-radius: 6px; padding: 0.75rem 1rem; font-size: 0.9rem; color: var(--gray); }
+        .part-item::before { content: '✓ '; color: var(--orange); font-weight: 700; }
+        .quote-cta { background: var(--card); border: 1px solid var(--orange); border-radius: 12px; padding: 2.5rem; text-align: center; margin-top: 3rem; }
+        .quote-cta h3 { font-family: 'Barlow Condensed', sans-serif; font-size: 1.8rem; margin-bottom: 0.75rem; }
+        .quote-cta p { color: var(--gray); margin-bottom: 1.5rem; }
+    </style>
+</head>
+<body>
+<div class="topbar">
+    <div class="container">
+        <span>📍 3313 Porter Rd D Suite 103, Katy, TX 77493</span>
+        <span class="sep">|</span>
+        <span>Mon–Sat: Open until 6 PM</span>
+        <a href="tel:3469076717" class="topbar-phone">📞 (346) 907-6717</a>
+    </div>
+</div>
+<nav class="navbar">
+    <div class="container nav-inner">
+        <a href="/" class="logo"><span class="logo-power">POWER</span><span class="logo-truck">TRUCK PARTS</span><span class="logo-llc">LLC</span></a>
+        <button class="nav-toggle" onclick="toggleNav()">☰</button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="/">Home</a></li>
+            <li><a href="/parts.html">Parts</a></li>
+            <li><a href="/about.html">About</a></li>
+            <li><a href="/contact.html">Contact</a></li>
+        </ul>
+    </div>
+</nav>
+
+<section class="page-hero">
+    <div class="container">
+        <h1>Parts <span class="accent">Inventory</span></h1>
+        <p>Heavy duty truck parts for all major makes and models. New, OEM & aftermarket.</p>
+    </div>
+</section>
+
+<div class="brands-strip">
+    <div class="container">
+        <div class="brands-label">Brands We Carry Parts For:</div>
+        <div class="brands-list">
+            <span class="brand-tag">Peterbilt</span>
+            <span class="brand-tag">Kenworth</span>
+            <span class="brand-tag">Freightliner</span>
+            <span class="brand-tag">Volvo</span>
+            <span class="brand-tag">International</span>
+            <span class="brand-tag">Mack</span>
+            <span class="brand-tag">Western Star</span>
+            <span class="brand-tag">Ford F-Series</span>
+        </div>
+    </div>
+</div>
+
+<section class="section">
+    <div class="container">
+        <div class="parts-category">
+            <div class="cat-header"><span class="cat-icon">🔧</span><h2>Engine Components</h2></div>
+            <div class="parts-list">
+                <div class="part-item">Oil & Air Filters</div>
+                <div class="part-item">Turbochargers</div>
+                <div class="part-item">Fuel Injectors</div>
+                <div class="part-item">Gaskets & Seals</div>
+                <div class="part-item">Belts & Hoses</div>
+                <div class="part-item">EGR Components</div>
+                <div class="part-item">Oil Pans</div>
+                <div class="part-item">Valve Covers</div>
+            </div>
+        </div>
+        <div class="parts-category">
+            <div class="cat-header"><span class="cat-icon">⚙️</span><h2>Drivetrain & Transmission</h2></div>
+            <div class="parts-list">
+                <div class="part-item">Clutch Kits</div>
+                <div class="part-item">Driveshafts</div>
+                <div class="part-item">Differentials</div>
+                <div class="part-item">U-Joints</div>
+                <div class="part-item">Axle Shafts</div>
+                <div class="part-item">Trans Filters</div>
+                <div class="part-item">Flywheel</div>
+                <div class="part-item">Pilot Bearings</div>
+            </div>
+        </div>
+        <div class="parts-category">
+            <div class="cat-header"><span class="cat-icon">🛑</span><h2>Brakes & Suspension</h2></div>
+            <div class="parts-list">
+                <div class="part-item">Brake Drums</div>
+                <div class="part-item">Brake Pads & Shoes</div>
+                <div class="part-item">Air Lines & Fittings</div>
+                <div class="part-item">Slack Adjusters</div>
+                <div class="part-item">Leaf Springs</div>
+                <div class="part-item">Shocks & Airbags</div>
+                <div class="part-item">King Pins</div>
+                <div class="part-item">Torque Rods</div>
+            </div>
+        </div>
+        <div class="parts-category">
+            <div class="cat-header"><span class="cat-icon">💡</span><h2>Electrical & Lighting</h2></div>
+            <div class="parts-list">
+                <div class="part-item">Alternators</div>
+                <div class="part-item">Starters</div>
+                <div class="part-item">Headlights & LEDs</div>
+                <div class="part-item">Marker Lights</div>
+                <div class="part-item">Switches & Relays</div>
+                <div class="part-item">Wiring Harnesses</div>
+                <div class="part-item">Batteries</div>
+                <div class="part-item">Fuse Panels</div>
+            </div>
+        </div>
+        <div class="parts-category">
+            <div class="cat-header"><span class="cat-icon">🌡️</span><h2>Cooling System</h2></div>
+            <div class="parts-list">
+                <div class="part-item">Radiators</div>
+                <div class="part-item">Water Pumps</div>
+                <div class="part-item">Thermostats</div>
+                <div class="part-item">Coolant Hoses</div>
+                <div class="part-item">Fan Clutches</div>
+                <div class="part-item">Fan Blades</div>
+            </div>
+        </div>
+        <div class="parts-category">
+            <div class="cat-header"><span class="cat-icon">🚛</span><h2>Cab & Exterior</h2></div>
+            <div class="parts-list">
+                <div class="part-item">Mirrors</div>
+                <div class="part-item">Door Handles</div>
+                <div class="part-item">Weatherstripping</div>
+                <div class="part-item">Step Assemblies</div>
+                <div class="part-item">Hood Latches</div>
+                <div class="part-item">Mud Flaps</div>
+            </div>
+        </div>
+
+        <div class="quote-cta">
+            <h3>Don't See What You Need?</h3>
+            <p>We can source parts for virtually any heavy duty truck. Give us a call or send us a message.</p>
+            <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;">
+                <a href="tel:3469076717" class="btn btn-primary">📞 Call (346) 907-6717</a>
+                <a href="/contact.html" class="btn btn-outline">Request a Part</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container footer-inner">
+        <div class="footer-brand">
+            <span class="logo-power">POWER</span> <span class="logo-truck">TRUCK PARTS</span> <span class="logo-llc">LLC</span>
+            <p>Your heavy duty truck parts supplier in Katy, Texas.</p>
+        </div>
+        <div class="footer-links">
+            <a href="/">Home</a><a href="/parts.html">Parts</a><a href="/about.html">About</a><a href="/contact.html">Contact</a>
+        </div>
+        <div class="footer-contact">
+            <div>📍 3313 Porter Rd D Suite 103, Katy TX 77493</div>
+            <div>📞 <a href="tel:3469076717">(346) 907-6717</a></div>
+        </div>
+    </div>
+    <div class="footer-bottom"><div class="container">© 2026 Power Truck Parts LLC · Katy, TX</div></div>
+</footer>
+<script>function toggleNav(){document.getElementById('navLinks').classList.toggle('open');}</script>
+</body>
+</html>

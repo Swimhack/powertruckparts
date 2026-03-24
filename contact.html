@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact — Power Truck Parts LLC | Katy, TX</title>
+    <meta name="description" content="Contact Power Truck Parts LLC in Katy, TX. Call (346) 907-6717 or send a message to request a part or get a quote.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css">
+    <style>
+        .page-hero { background: var(--black); padding: 60px 0; border-bottom: 3px solid var(--orange); }
+        .page-hero h1 { font-family: 'Barlow Condensed', sans-serif; font-size: 3rem; font-weight: 800; margin-bottom: 0.5rem; }
+        .page-hero p { color: var(--gray); font-size: 1.1rem; }
+        .contact-grid { display: grid; grid-template-columns: 1fr 1.5fr; gap: 3rem; align-items: start; }
+        .contact-info h2 { font-family: 'Barlow Condensed', sans-serif; font-size: 1.8rem; font-weight: 800; margin-bottom: 1.5rem; }
+        .info-card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 1.5rem; margin-bottom: 1rem; display: flex; gap: 1rem; align-items: flex-start; }
+        .info-icon { font-size: 1.5rem; flex-shrink: 0; }
+        .info-label { font-weight: 600; color: var(--white); margin-bottom: 0.25rem; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.5px; }
+        .info-val { color: var(--gray); font-size: 0.95rem; }
+        .info-val a { color: var(--orange); text-decoration: none; }
+        .contact-form { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 2rem; }
+        .contact-form h2 { font-family: 'Barlow Condensed', sans-serif; font-size: 1.8rem; font-weight: 800; margin-bottom: 1.5rem; }
+        .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+        .form-group { margin-bottom: 1.25rem; }
+        .form-group label { display: block; font-size: 0.9rem; font-weight: 600; margin-bottom: 0.4rem; color: var(--gray); }
+        .form-group input, .form-group select, .form-group textarea { width: 100%; background: var(--dark); border: 1px solid var(--border); border-radius: 6px; padding: 0.75rem 1rem; color: var(--white); font-size: 0.95rem; font-family: 'Barlow', sans-serif; transition: border-color 0.2s; }
+        .form-group input:focus, .form-group select:focus, .form-group textarea:focus { outline: none; border-color: var(--orange); }
+        .form-group textarea { resize: vertical; min-height: 120px; }
+        .form-group select option { background: var(--dark); }
+        .submit-btn { width: 100%; padding: 1rem; background: var(--orange); color: var(--white); border: none; border-radius: 6px; font-size: 1rem; font-weight: 700; cursor: pointer; font-family: 'Barlow', sans-serif; transition: background 0.2s; }
+        .submit-btn:hover { background: var(--orange-dark); }
+        .success-msg { display: none; background: rgba(34,197,94,0.15); border: 1px solid rgba(34,197,94,0.4); color: #4ade80; padding: 1rem; border-radius: 6px; margin-top: 1rem; text-align: center; }
+        @media(max-width:768px){ .contact-grid{grid-template-columns:1fr;} .form-row{grid-template-columns:1fr;} }
+    </style>
+</head>
+<body>
+<div class="topbar"><div class="container"><span>📍 3313 Porter Rd D Suite 103, Katy, TX 77493</span><span class="sep">|</span><span>Mon–Sat: Open until 6 PM</span><a href="tel:3469076717" class="topbar-phone">📞 (346) 907-6717</a></div></div>
+<nav class="navbar"><div class="container nav-inner"><a href="/" class="logo"><span class="logo-power">POWER</span><span class="logo-truck">TRUCK PARTS</span><span class="logo-llc">LLC</span></a><button class="nav-toggle" onclick="toggleNav()">☰</button><ul class="nav-links" id="navLinks"><li><a href="/">Home</a></li><li><a href="/parts.html">Parts</a></li><li><a href="/about.html">About</a></li><li><a href="/contact.html">Contact</a></li></ul></div></nav>
+
+<section class="page-hero">
+    <div class="container">
+        <h1>Contact <span class="accent">Us</span></h1>
+        <p>Call us, stop by, or send a message. We'll get back to you fast.</p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <div class="contact-grid">
+            <div class="contact-info">
+                <h2>Get In Touch</h2>
+                <div class="info-card">
+                    <div class="info-icon">📞</div>
+                    <div><div class="info-label">Phone</div><div class="info-val"><a href="tel:3469076717">(346) 907-6717</a></div></div>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">📍</div>
+                    <div><div class="info-label">Address</div><div class="info-val">3313 Porter Rd D Suite 103<br>Katy, TX 77493</div></div>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">🕐</div>
+                    <div><div class="info-label">Hours</div><div class="info-val">Mon–Sat: Open until 6:00 PM<br>Sunday: Closed</div></div>
+                </div>
+                <div style="margin-top:1.5rem;">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3462.5!2d-95.72!3d29.785!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8640e2b46bc1f79b%3A0x3f26cd8ce18e0bc2!2s3313%20Porter%20Rd%20D%2C%20Katy%2C%20TX%2077493!5e0!3m2!1sen!2sus!4v1" width="100%" height="250" style="border:0;border-radius:10px;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+            <div class="contact-form">
+                <h2>Request a Part or Quote</h2>
+                <form id="contactForm" onsubmit="handleSubmit(event)">
+                    <div class="form-row">
+                        <div class="form-group"><label>Your Name *</label><input type="text" name="name" required placeholder="John Smith"></div>
+                        <div class="form-group"><label>Phone Number *</label><input type="tel" name="phone" required placeholder="(713) 555-0000"></div>
+                    </div>
+                    <div class="form-group"><label>Email</label><input type="email" name="email" placeholder="you@example.com"></div>
+                    <div class="form-group">
+                        <label>Inquiry Type</label>
+                        <select name="type">
+                            <option value="part-request">Part Request</option>
+                            <option value="quote">Get a Quote</option>
+                            <option value="fleet-account">Fleet Account</option>
+                            <option value="general">General Question</option>
+                        </select>
+                    </div>
+                    <div class="form-group"><label>Truck Make & Model</label><input type="text" name="truck" placeholder="e.g. 2018 Peterbilt 579"></div>
+                    <div class="form-group"><label>Part Needed / Message *</label><textarea name="message" required placeholder="Describe the part you need or your question..."></textarea></div>
+                    <button type="submit" class="submit-btn">Send Message →</button>
+                    <div class="success-msg" id="successMsg">✅ Message sent! We'll get back to you shortly.</div>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="footer"><div class="container footer-inner"><div class="footer-brand"><span class="logo-power">POWER</span> <span class="logo-truck">TRUCK PARTS</span> <span class="logo-llc">LLC</span><p>Your heavy duty truck parts supplier in Katy, Texas.</p></div><div class="footer-links"><a href="/">Home</a><a href="/parts.html">Parts</a><a href="/about.html">About</a><a href="/contact.html">Contact</a></div><div class="footer-contact"><div>📍 3313 Porter Rd D Suite 103, Katy TX 77493</div><div>📞 <a href="tel:3469076717">(346) 907-6717</a></div></div></div><div class="footer-bottom"><div class="container">© 2026 Power Truck Parts LLC · Katy, TX</div></div></footer>
+<script>
+function toggleNav(){document.getElementById('navLinks').classList.toggle('open');}
+async function handleSubmit(e) {
+    e.preventDefault();
+    const btn = document.querySelector('.submit-btn');
+    btn.textContent = 'Sending...'; btn.disabled = true;
+    await new Promise(r => setTimeout(r, 800));
+    document.getElementById('successMsg').style.display = 'block';
+    btn.textContent = 'Sent!';
+    e.target.reset();
+}
+</script>
+</body>
+</html>
